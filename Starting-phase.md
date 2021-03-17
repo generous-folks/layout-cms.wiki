@@ -8,14 +8,21 @@ L'idée est d'avoir une solution CMS simple et limitée, mais facile à mettre e
 **Pourquoi nous plutôt que wordpress ou wix ?**
 Wix et WordPress sont des solutions très complètes, difficile de rivaliser.
 
- 1. Avoir un résultat pro seul est compliqué (hors vitrine)
- 2. La partie CMS
+Cependant, 
+ 1. Technologies récentes
+ 2. Propriété du code
+ 3. Site performant
+ 4. Scalabilité
+ 5. Simplicité d'usage
 
 ## Besoins
 
 ### Hébergement
 
 Chaque client doit pouvoir "posséder" son architecture. Utiliser une solution Cloud managée telle que Google Cloud (Firebase) permet un hébergement payant au quota, les clients paieront donc uniquement leur nom de domaine et le traffic réel sur le site.
+
+Cette solution s'adresse donc particulièrement aux sites à faibles trafic (individuels et PME) pour des coûts nuls ou modeste, mais offre tout de même une haute disponibilité internationale et la possibilité d'encaisser de forts pics de trafics.
+La monétisation par la pub n'est pas encore intégrée à la roadmap.
 
 #### Pré-requis
 
@@ -24,6 +31,7 @@ Chaque client doit pouvoir "posséder" son architecture. Utiliser une solution C
 - Donner les accès aux différentes base de données
 - Tutoriels
 - Accompagnement forfaitaire
+- Intervention ponctuelles
 
 ##### Client
 
@@ -116,19 +124,30 @@ La cible par défaut de tous les sites étant d'avoir à minima une page vitrine
 
 - Créer des pages en composant des templates
 - Éditer le contenu des pages
+- Activer/Désactiver des pages
+- Activer/Désactiver des features
+- Emailing
 - (GDPR)
 
 ##### Nice to have
 
+- Splash Ads
 - 
 
 #### E-commerce
 
-- Product catalog
+- Product Catalog
+- Shopping Cart
+- Checkout Form
+- Third Party Payment
 
 #### Restaurant
 
 - Booking
 - Click n'collect
 - Products
+- PDF Menu(s)
 
+## Possible Alternatives
+
+Strapi
